@@ -1,0 +1,14 @@
+servlets\DashboardServlet.class
+servlets\LoginServlet.class
+servlets\AddWorkoutServlet.class
+models\User.class
+models\Workout.class
+servlets\DeleteWorkoutServlet.class
+servlets\ProfileServlet.class
+utils\DBUtils.class
+utils\PasswordUtils.class
+servlets\MLEvaluateServlet.class
+servlets\TestServlet.class
+ml\ActivityClassifier.class
+servlets\EditWorkoutServlet.class
+servlets\SignupServlet.class
